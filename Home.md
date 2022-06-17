@@ -66,6 +66,5 @@
 - `dice.range2dice`: Creates a die with the possible results of 0 .. N-1 with probability according to the input
 - `dice.binary`: Creates a die with results of 0 or 1
 ## Plotting
-- ~~`dice.plot`: Plots the statistics of a list of dice~~
-- ~~`dice.plott`: Plots the basic information of a list of dice~~
-- `dice.plot_var`: Plots the mean of a list of dice that depends on variables
+- `dice.plot_stats`: Plots the statistics of a list of dice that depends on variables
+- `dice.plot_mean`: Plots the mean of a list of dice that depends on variables
